@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Container - Premium Game Items Shop</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://i.ibb.co/v6PFm4yq/New-Project-2.png">
+    <link rel="shortcut icon" type="image/png" href="https://i.ibb.co/v6PFm4yq/New-Project-2.png">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/v6PFm4yq/New-Project-2.png">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Black Container - Your trusted marketplace for premium in-game items. Buy and sell Dragon Cannelloni, Headless Horseman, and more with secure transactions.">
+    <meta name="keywords" content="game items, buy game items, sell game items, premium items, Black Container">
+    
+    <!-- Open Graph / Discord Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Black Container - Premium Game Items Shop">
+    <meta property="og:description" content="Your trusted marketplace for premium in-game items. Secure buying and selling of Dragon Cannelloni, Headless Horseman, Strawberry Elephant, and more.">
+    <meta property="og:image" content="https://i.ibb.co/v6PFm4yq/New-Project-2.png">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:site_name" content="Black Container">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Black Container - Premium Game Items Shop">
+    <meta name="twitter:description" content="Your trusted marketplace for premium in-game items. Secure transactions guaranteed.">
+    <meta name="twitter:image" content="https://i.ibb.co/v6PFm4yq/New-Project-2.png">
+    
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#0d0d0d">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0d0d0d;
+            color: #fff;
+            min-height: 100vh;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+        
+        @keyframes backgroundPulse {
+            0%, 100% { background-color: #0d0d0d; }
+            50% { background-color: #111111; }
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.03) 0%, transparent 50%);
+            animation: backgroundPulse 8s ease-in-out infinite;
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+        
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes textGlow {
+            0%, 100% {
+                text-shadow: 0 0 20px rgba(255, 255, 255, 0.5),
+                             0 0 40px rgba(255, 255, 255, 0.3);
+            }
+            50% {
+                text-shadow: 0 0 30px rgba(255, 255, 255, 0.8),
+                             0 0 60px rgba(255, 255, 255, 0.5),
+                             0 0 80px rgba(255, 255, 255, 0.3);
+            }
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0 40px 0;
+            margin-bottom: 40px;
+            animation: fadeInDown 1s ease;
+        }
+        
+        .logo {
+            width: 120px;
+            height: auto;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease, imageFloat 4s ease-in-out infinite;
+            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
+        }
+        
+        h1 {
+            font-size: 3em;
+            font-weight: 700;
+            letter-spacing: 8px;
+            color: #ffffff;
+            text-transform: uppercase;
+            animation: textGlow 3s ease-in-out infinite;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 1em;
+            color: #999;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            animation: fadeInDown 1s ease 0.3s both;
+        }
+        
+        @keyframes slideInFromLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 30px 0;
+            border-bottom: 1px solid #333;
+            margin-bottom: 40px;
+            animation: fadeInDown 1s ease 0.5s both;
+        }
+        
+        nav a {
+            color: #999;
+            text-decoration: none;
+            font-size: 1.1em;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            position: relative;
+            animation: slideInFromLeft 0.6s ease both;
+        }
+        
+        nav a:nth-child(1) {
+            animation-delay: 0.7s;
+        }
+        
+        nav a:nth-child(2) {
+            animation-delay: 0.9s;
+        }
+        
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+            transform: translateY(-3px);
+        }
+        
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #fff;
+            transition: width 0.4s ease;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+        }
+        
+        nav a:hover::after {
+            width: 100%;
+        }
+        
+        @keyframes floatIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            padding: 20px;
+        }
+        
+        .product-card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            animation: floatIn 0.8s ease both;
+        }
+        
+        .product-card:nth-child(1) {
+            animation-delay: 1s;
+        }
+        
+        .product-card:nth-child(2) {
+            animation-delay: 1.2s;
+        }
+        
+        .product-card:hover {
+            border-color: #fff;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.2),
+                        0 0 60px rgba(255, 255, 255, 0.1);
+            transform: translateY(-10px) scale(1.02);
+        }
+        
+        @keyframes shimmer {
+            0% {
+                left: -100%;
+            }
+            100% {
+                left: 100%;
+            }
+        }
+        
+        .product-image {
+            width: 100%;
+            height: 300px;
+            background: #0d0d0d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.15), transparent);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+        
+        @keyframes imageFloat {
+            0%, 100% {
+                transform: translateY(0px) scale(1);
+            }
+            50% {
+                transform: translateY(-5px) scale(1.03);
+            }
+        }
+        
+        @keyframes imageGlow {
+            0%, 100% {
+                filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
+            }
+            50% {
+                filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.6));
+            }
+        }
+        
+        .product-image img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+            filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.3));
+            transition: all 0.4s ease;
+            animation: imageFloat 4s ease-in-out infinite;
+        }
+        
+        .product-card:hover .product-image img {
+            animation: imageFloat 2s ease-in-out infinite, imageGlow 2s ease-in-out infinite;
+            transform: scale(1.1);
+        }
+        
+        .product-info {
+            padding: 30px;
+        }
+        
+        .trust-badge {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+            color: #aaa;
+            line-height: 1.6;
+            animation: fadeInUp 0.5s ease 0.3s both;
+        }
+        
+        .trust-badge::before {
+            content: "✓";
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin-right: 8px;
+            text-align: center;
+            line-height: 20px;
+            font-weight: bold;
+            color: #fff;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .product-name {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+        }
+        
+        .product-card:hover .product-name {
+            transform: translateX(5px);
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+        }
+        
+        @keyframes priceGlow {
+            0%, 100% {
+                text-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+            }
+            50% {
+                text-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+            }
+        }
+        
+        .product-price {
+            font-size: 2.2em;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 25px;
+            animation: priceGlow 2s ease-in-out infinite;
+        }
+        
+        @keyframes buttonPulse {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(255, 255, 255, 0.6);
+            }
+        }
+        
+        .buy-btn {
+            width: 100%;
+            padding: 16px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1.1em;
+            font-weight: 600;
+            text-transform: uppercase;
+            background: #ffffff;
+            border: 2px solid #ffffff;
+            border-radius: 8px;
+            color: #0d0d0d;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 2px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .buy-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .buy-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .buy-btn:hover {
+            background: transparent;
+            color: #ffffff;
+            animation: buttonPulse 1s ease-in-out infinite;
+            transform: translateY(-2px);
+        }
+        
+        .buy-btn:active {
+            transform: scale(0.95);
+        }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.95);
+            overflow-y: auto;
+        }
+        
+        .modal.show {
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .modal.hide {
+            animation: fadeOut 0.3s ease forwards;
+        }
+        
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .modal-content {
+            background: #1a1a1a;
+            margin: 10% auto;
+            padding: 50px;
+            border: 1px solid #fff;
+            border-radius: 12px;
+            width: 90%;
+            max-width: 500px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 0 50px rgba(255, 255, 255, 0.3);
+            animation: modalGlow 2s ease-in-out infinite;
+        }
+        
+        .modal.show .modal-content {
+            animation: slideDown 0.4s ease, modalGlow 2s ease-in-out infinite;
+        }
+        
+        .modal.hide .modal-content {
+            animation: slideUp 0.3s ease forwards;
+        }
+        
+        @keyframes slideUp {
+            from {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+        }
+        
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes modalGlow {
+            0%, 100% {
+                box-shadow: 0 0 50px rgba(255, 255, 255, 0.3);
+            }
+            50% {
+                box-shadow: 0 0 70px rgba(255, 255, 255, 0.5);
+            }
+        }
+        
+        .cashout-modal .modal-content {
+            max-width: 1200px;
+            padding: 40px;
+        }
+        
+        .cashout-products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        
+        .cashout-card {
+            background: #0d0d0d;
+            border: 1px solid #333;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.4s ease;
+            animation: floatIn 0.5s ease both;
+        }
+        
+        .cashout-card:nth-child(1) {
+            animation-delay: 0.1s;
+        }
+        
+        .cashout-card:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .cashout-card:nth-child(3) {
+            animation-delay: 0.3s;
+        }
+        
+        .cashout-card:hover {
+            border-color: #fff;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+            transform: translateY(-5px) scale(1.02);
+        }
+        
+        .cashout-image {
+            width: 100%;
+            height: 200px;
+            background: #0d0d0d;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 1px solid #333;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cashout-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            animation: shimmer 4s ease-in-out infinite;
+        }
+        
+        .cashout-image img {
+            max-width: 70%;
+            max-height: 70%;
+            object-fit: contain;
+            filter: drop-shadow(0 0 15px rgba(255, 255, 255, 0.2));
+            transition: all 0.3s ease;
+        }
+        
+        .cashout-card:hover .cashout-image img {
+            filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.5));
+            transform: scale(1.1);
+        }
+        
+        .cashout-info {
+            padding: 20px;
+        }
+        
+        .cashout-name {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #fff;
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .cashout-card:hover .cashout-name {
+            transform: translateX(3px);
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+        }
+        
+        .cashout-price {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 15px;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+        
+        .sell-btn {
+            width: 100%;
+            padding: 12px;
+            font-family: 'Inter', sans-serif;
+            font-size: 1em;
+            font-weight: 600;
+            text-transform: uppercase;
+            background: #ffffff;
+            border: 2px solid #ffffff;
+            border-radius: 6px;
+            color: #0d0d0d;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .sell-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.5s, height 0.5s;
+        }
+        
+        .sell-btn:hover::before {
+            width: 250px;
+            height: 250px;
+        }
+        
+        .sell-btn:hover {
+            background: transparent;
+            color: #ffffff;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(90deg);
+            }
+        }
+        
+        .close {
+            position: absolute;
+            right: 25px;
+            top: 20px;
+            color: #999;
+            font-size: 35px;
+            font-weight: 300;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .close:hover {
+            color: #fff;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+            animation: rotate 0.3s ease;
+        }
+        
+        .modal h2 {
+            font-size: 2em;
+            color: #fff;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+            animation: textGlow 2s ease-in-out infinite;
+        }
+        
+        .modal p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin: 25px 0;
+            color: #ccc;
+            animation: fadeInUp 0.5s ease 0.2s both;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .discord-link {
+            display: inline-block;
+            padding: 16px 40px;
+            margin-top: 25px;
+            background: #fff;
+            color: #0d0d0d;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1em;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+            border: 2px solid #fff;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.4);
+            animation: fadeInUp 0.5s ease 0.4s both;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .discord-link::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+        
+        .discord-link:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .discord-link:hover {
+            background: transparent;
+            color: #fff;
+            box-shadow: 0 0 50px rgba(255, 255, 255, 0.6);
+            animation: bounce 0.6s ease infinite;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+                letter-spacing: 4px;
+            }
+            
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://i.ibb.co/v6PFm4yq/New-Project-2.png" alt="Black Container Logo" class="logo">
+            <h1>BLACK CONTAINER</h1>
+            <p class="tagline">Premium Game Items</p>
+        </header>
+        
+        <nav>
+            <a href="#" onclick="openCashoutModal(); return false;">Cashout</a>
+            <a href="https://discord.gg/Vp4fy8hPM3" target="_blank">Discord</a>
+        </nav>
+        
+        <div class="products">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.ibb.co/Nq3m8pT/image.png" alt="Dragon Cannelloni">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Dragon Cannelloni</h2>
+                    <div class="product-price">$65</div>
+                    <div class="trust-badge">Our premium pricing ensures secure, verified transactions and protects you from scams.</div>
+                    <button class="buy-btn" onclick="openModal()">Buy Now</button>
+                </div>
+            </div>
+            
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://i.ibb.co/ycYFyRCT/image.png" alt="Headless Horseman">
+                </div>
+                <div class="product-info">
+                    <h2 class="product-name">Headless Horseman</h2>
+                    <div class="product-price">$399</div>
+                    <div class="trust-badge">Our premium pricing ensures secure, verified transactions and protects you from scams.</div>
+                    <button class="buy-btn" onclick="openModal()">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2>Complete Your Purchase</h2>
+            <p>Join our Discord server to finalize your order</p>
+            <a href="https://discord.gg/Vp4fy8hPM3" target="_blank" class="discord-link">Join Discord Server</a>
+        </div>
+    </div>
+    
+    <div id="cashoutModal" class="modal cashout-modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCashoutModal()">&times;</span>
+            <h2>Sell Your Items</h2>
+            <p style="color: #999; margin-top: 10px;">Join our Discord to complete your cashout</p>
+            
+            <div class="cashout-products">
+                <div class="cashout-card">
+                    <div class="cashout-image">
+                        <img src="https://i.ibb.co/Nq3m8pT/image.png" alt="Dragon Cannelloni">
+                    </div>
+                    <div class="cashout-info">
+                        <h3 class="cashout-name">Dragon Cannelloni</h3>
+                        <div class="cashout-price">$40.00</div>
+                        <button class="sell-btn" onclick="openModal()">Sell Now</button>
+                    </div>
+                </div>
+                
+                <div class="cashout-card">
+                    <div class="cashout-image">
+                        <img src="https://i.ibb.co/ycYFyRCT/image.png" alt="Headless Horseman">
+                    </div>
+                    <div class="cashout-info">
+                        <h3 class="cashout-name">Headless Horseman</h3>
+                        <div class="cashout-price">$100.00</div>
+                        <button class="sell-btn" onclick="openModal()">Sell Now</button>
+                    </div>
+                </div>
+                
+                <div class="cashout-card">
+                    <div class="cashout-image">
+                        <img src="https://i.ibb.co/nMjSHrHC/image.png" alt="Strawberry Elephant">
+                    </div>
+                    <div class="cashout-info">
+                        <h3 class="cashout-name">Strawberry Elephant</h3>
+                        <div class="cashout-price">$165.00</div>
+                        <button class="sell-btn" onclick="openModal()">Sell Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function openModal() {
+            const modal = document.getElementById('purchaseModal');
+            document.getElementById('cashoutModal').style.display = 'none';
+            modal.style.display = 'block';
+            modal.classList.remove('hide');
+            modal.classList.add('show');
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('purchaseModal');
+            modal.classList.remove('show');
+            modal.classList.add('hide');
+            setTimeout(() => {
+                modal.style.display = 'none';
+                modal.classList.remove('hide');
+            }, 300);
+        }
+        
+        function openCashoutModal() {
+            const modal = document.getElementById('cashoutModal');
+            modal.style.display = 'block';
+            modal.classList.remove('hide');
+            modal.classList.add('show');
+        }
+        
+        function closeCashoutModal() {
+            const modal = document.getElementById('cashoutModal');
+            modal.classList.remove('show');
+            modal.classList.add('hide');
+            setTimeout(() => {
+                modal.style.display = 'none';
+                modal.classList.remove('hide');
+            }, 300);
+        }
+        
+        window.onclick = function(e) {
+            const modal = document.getElementById('purchaseModal');
+            const cashoutModal = document.getElementById('cashoutModal');
+            if (e.target == modal) {
+                closeModal();
+            }
+            if (e.target == cashoutModal) {
+                closeCashoutModal();
+            }
+        }
+    </script>
+</body>
+</html>
